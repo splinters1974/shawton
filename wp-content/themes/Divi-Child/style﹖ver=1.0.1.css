@@ -1,0 +1,20 @@
+  /*
+Theme Name: Divi Child Theme
+Description: Divi Child Theme
+Author:  White Label
+Author URI:  https://white-label.co.uk
+Template: Divi
+Version:  1.0.1
+*/
+
+ 
+/* Theme customizations - add your custom CSS code here so that it isn't deleted when you update your theme. Alternatively use the space within Theme Options in the Divi WordPress tab
+------------------------------------------------------- */
+
+ul.sub-menu {width:320px !important;}
+
+ul.sub-menu li {width:300px !important;}
+
+ul.sub-menu li a {width:280px !important;}
+
+body, input, textarea, select, .et_pb_text {font-family:montserrat !important;}
